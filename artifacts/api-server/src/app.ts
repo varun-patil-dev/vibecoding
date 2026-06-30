@@ -1,5 +1,6 @@
 import express, { type Express } from "express";
 import cors from "cors";
+// @ts-ignore - Supress Vercel TypeScript errors for pino-http
 import pinoHttp from "pino-http";
 import router from "./routes";
 import { logger } from "./lib/logger";
